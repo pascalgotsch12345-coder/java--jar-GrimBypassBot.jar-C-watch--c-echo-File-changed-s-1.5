@@ -1,0 +1,1 @@
+  python src/grim_bypass_bot.py /path/to/watch -c "echo File changed: %s"
